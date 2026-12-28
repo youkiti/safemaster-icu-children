@@ -112,10 +112,10 @@ figure as `.png` and `.svg`.
 | Table S4 | Harm grades by care setting | `TableS1_harm_grade_by_setting` |
 | Table S5 | Outcomes by incident category and care setting | `TableS2_severity_by_category_setting` |
 | Table S6 | Sequential adjustment | `Table_sequential_main` |
-| Table S7 | Estimates for report year in the main model | `TableS_year_main_model` |
+| Table S7 | Estimates for report year, whole cohort and NICU excluded | `TableS_year_main_model`, `TableS_year_noNICU_model` |
 | Table S8 | Sensitivity analyses | `TableS_sensitivity` |
 | Table S9 | Interaction tests | `TableS_interactions` |
-| Table S10 | Model excluding the NICU | `Table3_noNICU_model` |
+| Table S10 | Models excluding the NICU: (a) sequential adjustment, (b) main model | `Table3_noNICU_model_sequential`, `Table3_noNICU_model` |
 | Table S11 | Severe outcomes by staff occupation and incident category | `TableS3_severity_by_occupation_category` |
 | Table S12 | Physicians versus nurses | `TableS4_physician_PR` |
 | Figure 1 | Flow of the reports | `Figure1_flow` |
@@ -123,8 +123,7 @@ figure as `.png` and `.svg`.
 | Figure 3 | Prevalence ratios by step of adjustment | `Figure4_sequential_PR` |
 | Figure S1 | Outcomes and treatment by care setting | `Figure2_setting_casemix` |
 
-The other outputs are details and checks: `Table3_noNICU_model_sequential`,
-`TableS_year_noNICU_model`, `sensitivity_numeric.csv` (unrounded estimates for age group in the
+The other outputs are details and checks: `sensitivity_numeric.csv` (unrounded estimates for age group in the
 main and sensitivity models), `check_*.csv`, `run_log.txt` (sample sizes, warnings and models that
 could not be estimated), `STATUS.txt` and `sessionInfo.txt`.
 
