@@ -140,7 +140,8 @@ only, without narratives or drafts.
 
 ## Use of AI
 
-The analysis code was written with the help of Claude (Anthropic).
+The analysis code was written and reviewed with AI coding tools, including Claude Opus 5.6
+(Anthropic) and, through Codex, GPT-6.3-Astra and GPT-6.2-Sol (OpenAI).
 
 ## Limitations
 
