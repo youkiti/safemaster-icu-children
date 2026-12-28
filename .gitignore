@@ -1,0 +1,6 @@
+# Input data and outputs are never committed.
+data/*
+!data/.gitkeep
+projects/*/output/*
+!projects/*/output/.gitkeep
+.Rhistory
